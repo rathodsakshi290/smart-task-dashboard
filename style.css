@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family: 'Poppins', sans-serif;
+
+  background: linear-gradient(135deg, #0f172a, #111827);
+
+  color: white;
+
+  min-height: 100vh;
+
+  display: flex;
+
+  justify-content: center;
+
+  padding: 40px;
+}
+
+.container {
+
+  width: 100%;
+
+  max-width: 800px;
+}
+
+.header {
+
+  margin-bottom: 35px;
+}
+
+.header h1 {
+
+  font-size: 42px;
+
+  font-weight: 700;
+
+  margin-bottom: 10px;
+}
+
+.header p {
+
+  color: #94a3b8;
+
+  font-size: 16px;
+}
+
+.task-input {
+
+  background: rgba(255,255,255,0.05);
+
+  backdrop-filter: blur(10px);
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 30px;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+}
+
+.task-input input {
+
+  flex: 1;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: #1e293b;
+
+  color: white;
+
+  font-size: 15px;
+
+  outline: none;
+}
+
+.task-input input::placeholder {
+
+  color: #94a3b8;
+}
+
+#taskTime {
+
+  min-width: 220px;
+
+  color-scheme: dark;
+
+  cursor: pointer;
+}
+
+.task-input button {
+
+  padding: 15px 24px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.task-input button:hover {
+
+  transform: translateY(-2px);
+
+  opacity: 0.9;
+}
+
+.task {
+
+  background: rgba(255,255,255,0.05);
+
+  backdrop-filter: blur(10px);
+
+  border-radius: 20px;
+
+  padding: 20px;
+
+  margin-bottom: 18px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+
+  transition: 0.3s;
+}
+
+.task:hover {
+
+  transform: translateY(-3px);
+}
+
+.left {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 15px;
+}
+
+.left input[type="checkbox"] {
+
+  width: 22px;
+
+  height: 22px;
+
+  accent-color: #8b5cf6;
+
+  cursor: pointer;
+}
+
+.task-content {
+
+  display: flex;
+
+  flex-direction: column;
+}
+
+.task-content span {
+
+  font-size: 17px;
+
+  font-weight: 500;
+}
+
+.task-content p {
+
+  color: #94a3b8;
+
+  margin-top: 5px;
+
+  font-size: 13px;
+}
+
+.task.completed span {
+
+  text-decoration: line-through;
+
+  opacity: 0.5;
+}
+
+.deleteBtn {
+
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+
+  border: none;
+
+  color: white;
+
+  padding: 10px 14px;
+
+  border-radius: 12px;
+
+  cursor: pointer;
+
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.deleteBtn:hover {
+
+  opacity: 0.8;
+}
